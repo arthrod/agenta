@@ -80,7 +80,7 @@
         "typescript": "5.8.3",
         "use-animation-frame": "^0.2.1",
         "usehooks-ts": "^3.1.0",
-        "uuid": "^11.1.0"
+        "uuid": "^14.0.0"
     },
     "devDependencies": {
         "@agenta/web-tests": "workspace:../tests",
