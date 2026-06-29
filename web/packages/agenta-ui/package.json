@@ -100,7 +100,7 @@
         "@types/react-resizable": "^3.0.7",
         "@types/uuid": "^9.0.8",
         "ajv": "^8.18.0",
-        "js-yaml": "^4.1.1",
+        "js-yaml": "^4.2.0",
         "lexical": "^0.40.0",
         "lodash": ">=4.17.23",
         "typescript": "5.8.3"
